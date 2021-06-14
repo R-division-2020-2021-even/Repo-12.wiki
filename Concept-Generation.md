@@ -17,7 +17,7 @@
 |11|	Refilling media again|
 |12|	Stop for safety|
 
-## 2.2 Function Tree 
+## 2.2 Function Tree ![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/69360143?alt=media&token=caf52645-1466-4982-b224-29ca1816cbb3) 
 ## 2.3 Morphological Chart
 
 |SI.no| Functions                  |Option 1|Option 2|Option 3|Option 4|
