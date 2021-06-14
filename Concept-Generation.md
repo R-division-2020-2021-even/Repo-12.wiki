@@ -1,4 +1,4 @@
-# 2.Conceptual Design and Product Architecture
+# 2.Concept Generation
 
 ## 2.1 Establishing Functions 
                                    Table 1:List of all identified functions
@@ -17,7 +17,7 @@
 |11|	Refilling media again|
 |12|	Stop for safety|
 
-**Morphological Chart**
+## 2.3 Morphological Chart
 
 |SI.no| Functions                  |Option 1|Option 2|Option 3|Option 4|
 |-----|----------------------------|--------|--------|--------|--------|
