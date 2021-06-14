@@ -17,14 +17,6 @@
 |11|	Refilling media again|
 |12|	Stop for safety|
 
-## 2.2 Function tree
-|Loading|	Processing|	Regulator/Indicator|
-|-------|-----------------|------------------------|
-|Fill media in machine|	Sense the plates|	Start the process|
-|Hold the plates|	Load the media|	End the process|
-|Fill the plates with media|	Disposing media|	Trial ,Error if not working|
-|Moving of plates|	Refilling media again|	Stop for safety|
-
 **Morphological Chart**
 
 |SI.no| Functions                  |Option 1|Option 2|Option 3|Option 4|
