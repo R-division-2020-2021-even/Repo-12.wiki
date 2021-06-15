@@ -29,12 +29,3 @@
 |5|Petri plate holder| Mechanical arm ![](https://www.trossenrobotics.com/Shared/Images/Product/WidowX-250-Robot-Arm/Img0243.jpg)| Edge clamping ![](https://images.homedepot-static.com/productImages/16c848b2-e883-4799-b3b9-18be1f0f7efb/svn/bessey-clamps-b-ec3-64_1000.jpg)| Gripper belt ![](https://th.bing.com/th/id/OIP.17Ay6T-591fgPXv2rN5O7AHaLG?w=115&h=180&c=7&o=5&pid=1.7)| Robotic clamp ![](https://s3-ap-southeast-1.amazonaws.com/a2.datacaciques.com/16/12/27/y7fu749htgv1x8zl/9689e31fd31d1f7b.jpg)|
 |6|Process completion indicator| Buzzer ![](https://th.bing.com/th/id/OIP.dLJv3im82E7j3fk-wRmakAHaE8?w=297&h=198&c=7&o=5&pid=1.7)| LCD screen display ![](https://www.diyelectronics.co.za/store/6761-thickbox_default/lcd-display-16x2-white-on-blue-i2c-backpack-controlled.jpg)| LED indicator ![](https://th.bing.com/th/id/OIP.L95_seeAAWLXwmDuKRfqBgHaHa?pid=ImgDet&rs=1)| Speaker ![](https://th.bing.com/th/id/OIP.UJLF65RkOFUfN9R8KCYB3AHaF9?pid=ImgDet&rs=1)| 
 
-## 2.4 Concepts 
-
-### Concept 1 ![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/310193166?alt=media&token=2c6bb7f8-0e92-4694-8c18-933e3ad50624)	
-
-### Concept 2![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/863306674?alt=media&token=afae512b-4666-4510-a5fe-cfceb0e369d1) 
-
-### Concept 3 ![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/1072097882?alt=media&token=51caaec5-822d-426d-bf5b-67366a2182dd)
-
-### Concept 4 ![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/783337721?alt=media&token=39cd4d61-c35b-45a2-a387-e80fcccc0156)
