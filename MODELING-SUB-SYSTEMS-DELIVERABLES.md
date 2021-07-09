@@ -9,5 +9,8 @@
 ## INDICATION UNIT
 ![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/264579056?alt=media&token=5565fa75-10c2-4097-8b1d-c2cf369c3d76)
 
+# 3.SUB SYSTEM WISE BILL OF MATERIALS
+
+
 
 
