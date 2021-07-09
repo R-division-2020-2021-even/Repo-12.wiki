@@ -3,3 +3,11 @@
 ## INTERACTION UNIT![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/191919688?alt=media&token=16b59433-0e0c-4a39-ad4a-eee4e28a90dd)
 ## INDICATION UNIT ![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/11796220?alt=media&token=eb387aa3-338a-4d47-8fd3-115a01e01081)
 
+# 2.SUB SYSTEM WISE CIRCUIT DIAGRAM
+## HANDLING UNIT AND INTERACTION UNIT
+
+## INDICATION UNIT
+![](https://firebasestorage.googleapis.com/v0/b/photo-to-link.appspot.com/o/264579056?alt=media&token=5565fa75-10c2-4097-8b1d-c2cf369c3d76)
+
+
+
